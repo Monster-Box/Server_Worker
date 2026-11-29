@@ -1,4 +1,4 @@
 
 export default {
-  home: 'https://baigram.pages.dev',
+  home: 'https://baigram.tv11.us/',
 }
