@@ -46,7 +46,7 @@ export default {
       "dflink": "https://mepage.tv11.us/",
       "website": "https://baigram.tv11.us",
       "changelog_link": "https://baigram.tv11.us/changelog",
-      "about_text": "Official free messaging app based on [Baigram API](https://baigram.tv11.us/#downloa) for speed and security.\n\nSource code is available on [GitHub](https://github.com/Monster-Box)"
+      "about_text": "Official free messaging app based on [Baigram API](https://baigram.tv11.us/#download) for speed and security.\n\nSource code is available on [GitHub](https://github.com/Monster-Box)"
     }
   ]
 };
